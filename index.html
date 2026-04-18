@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.inputmask/5.0.6/jquery.inputmask.min.js"></script>
+    <title>Ирбис +</title>
+</head>
+<body>
+    <header class="header">
+            <div class="header__content wrap">
+                <div class="header__nav">
+                    <img src="imges/logo.svg" alt="">
+                        <a href="#" class="menu-btn ">
+                            <span></span>
+                        </a>
+                            <nav id="nav">
+                                <ul class="navbar">
+                                    <li><a href="#her">Главная</a></li>
+                                    <li><a href="#accept">Услуги</a></li>
+                                    <li><a href="#spec">Доктора</a></li>
+                                    <li><a href="#rev">Отзывы</a></li>
+                                    <li><a href="#consul">Запись</a></li>
+                                </ul>
+                            </nav>
+                                <div class="header__contact">
+                                    <a href="tel:+79889431495">+7 988 943 14 95</a>
+                                    <img src="imges/contacts.svg" alt="">
+                                </div>                       
+                </div>
+
+                <div class="header__main" id="her">
+                    <div class="header__main-title">
+                        <h1><span>Круглосуточная</span><br>Ветеринарная клиника</h1>
+                            <div class="img-hare">
+                                <img  src="imges/hare.svg" alt="">
+                            </div>
+                    </div>
+                    <div class="header__main-box">
+                        <div class="left">
+                            <p class="top">Безопасная</p>
+                            <p class="center">Сертифицированная</p>
+                            <p class="bott">Доступная</p>
+                            <button id="btmCons">Записаться</button>
+                        </div>
+                        <div class="right">
+                            <div class="right__top">
+                                <p class="right__top-title">Диагностика ежегодная</p>
+                                <p class="right__top-ex">Ежегодный профилактический прием </p>
+                            </div>
+                            <div class="right__bott">
+                                <p class="right__bott-title">76%</p>
+                                <p class="right__bott-ex">видов питомцев изучено</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </header>
+    <div class="btn-up btn-up_hide"></div>
+    <div class="main">
+        <div class="main__content wrap">
+            <div class="main__top">
+                <div class="main__top-description">
+                    <p class="main__top-title">Мы помогаем без боли</p>
+                    <p class="main__top-ex">Растим поколение профессиональных ветеринаров, изучаем как можно больше видов лечения, чтобы ни один из ваших домашних питомцев не мог серьезно пострадать</p>
+                        <div class="main__top-img">
+                            <img src="imges/dog.svg" alt="">
+                            <img src="imges/rat.svg" alt="">
+                            <img src="imges/rabbit.svg" alt="">
+                        </div>
+                </div>
+                    <div class="main__top-banner"></div>
+            </div>
+            <div class="main__bott">
+                <div class="main__bott-opening">
+                    <p class="main__bott-title">Открытие первой нашей клиники в 2006 году</p>
+                    <p class="main__bott-ex">Растим поколение настоящих специалистов в своем деле</p>
+                </div>
+
+                <div class="main__bott-salvation">
+                    <p class="salvation__title"><span class="right__bott-title">10</span>тыс.</p>
+                    <p class="main__bott-text">спасенных животных по всему миру</p>
+                </div>
+
+                <div class="main__bott-img">
+                    <img src="imges/doges.png" alt="">
+                </div>
+
+                <div class="main__bott-experience">
+                    <p class="experience__title"><span class="experience__title-bold">Средний опыт</span><br>профессионализма наших специалистов</p>
+                    <p class="experience__ex"><span class="right__bott-title">7</span>лет</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="accept" id="accept">
+        <div class="accept__content wrap">
+            <div class="accept__content-text">
+                <h2>Кого принимаем?</h2>
+                <p>Мы предлагаем широкий спектр услуг, чтобы обеспечить благополучие и здоровье вашего питомца</p>
+            </div>
+            <div class="accept__content-cards">
+                <div class="cards__top">
+                    <div class="cards__general">
+                        <p>Кошки</p>
+                        <img src="imges/cats.png" alt="">
+                    </div>
+                    <div class="cards__general">
+                        <p>Попугай</p>
+                        <img src="imges/parrot.png" alt="">
+                    </div>
+                    <div class="cards__general">
+                        <p>Собака</p>
+                        <img src="imges/dogser.png" alt="">
+                    </div>
+                    <div class="cards__general">
+                        <p>Ежики</p>
+                        <img src="imges/hedgehog.png" alt="">
+                    </div>
+                    <div class="cards__general">
+                        <p>Крысы</p>
+                        <img src="imges/ratr.png" alt="">
+                    </div>
+                    <div class="cards__general">
+                        <p>Черепахи</p>
+                        <img src="imges/turtle.png" alt="">
+                    </div>
+                    <div class="cards__general">
+                        <p>Хомяки</p>
+                        <img src="imges/hamster.png" alt="">
+                    </div>
+                    <div class="cards__general">
+                        <p>Обезьяны</p>
+                        <img src="imges/manki.png" alt="">
+                    </div>                      
+                </div>
+            </div>
+            <div class="accept__content-note">
+                <p class="note-title">Другие виды питомцев</p>
+                <p class="note-ex">Бородатая агамы, улитки, гекконы, змеи, лягушки, птицы, карликовые свиньи, лошади</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="specialists" id="spec">
+        <div class="specialists-content wrap">
+            <div class="specialists-content-text">
+                <h3>Наши специалисты</h3>
+            </div>
+            <div class="specialists-content-cards">
+                <div class="specialists__top">
+
+                    <div class="specialists__top-text">
+                            <p class="specialists__title">Открытие первой нашей клиники<br>в 2006 году</p>
+                            <p class="specialists__ex">Растим поколение настоящих специалистов в своем деле</p>
+                    </div>
+
+                    <div class="specialists__top-cards">
+                        <img src="imges/spec1.png" alt="">
+                            <p class="specialists__top-title">Геральд Бутоньерозе</p>
+                            <p class="specialists__top-ex">Общий ветеринар, 8 лет опыта</p>
+                    </div>
+
+                    <div class="specialists__top-cards">
+                        <img src="imges/spec2.svg" alt="">
+                            <p class="specialists__top-title">Виолетта Карше</p>
+                            <p class="specialists__top-ex">Вет-хирург, 4 года опыта</p>
+                    </div>
+
+                    <div class="specialists__top-cards">
+                        <img src="imges/spec3.svg" alt="">
+                            <p class="specialists__top-title">Лаура Витальевна</p>
+                            <p class="specialists__top-ex">Специалист по грызунам, 4 года опыта</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="variety">
+        <div class="variety__content wrap">
+            <div class="variety__content-title">
+                <h3>Виды стандартных услуг</h3>
+                <p>Мы предлагаем широкий спектр услуг, чтобы обеспечить благополучие и здоровье вашего питомца</p>
+            </div>
+            <div class="variety__content-cards">
+                <div class="variety__box">
+                    <p class="variety-title">Груминг</p>
+                    <img src="imges/scissors.svg" alt="">
+                    <p class="variety-ex">Cтрижки для удобства вашего питомца</p>
+                </div>
+                <div class="variety__box pink">
+                    <p class="variety-title">Прием</p>
+                    <img src="imges/honey.svg" alt="">
+                    <p class="variety-ex">Осмотр вашего друга</p>
+                </div>
+                <div class="variety__box">
+                    <p class="variety-title">Вакцинация</p>
+                    <img src="imges/injection.svg" alt="">
+                    <p class="variety-ex">Отечественные и зарубежные вакцины</p>
+                </div>
+                <div class="variety__box swamp">
+                    <p class="variety-title">Стационар</p>
+                    <img src="imges/robe.svg" alt="">
+                    <p class="variety-ex">Постоянная забота о вашем питомце</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="services">
+        <div class="services__content wrap">
+            <h4>Другие услуги уточняются у специалистов</h4>
+            <p>Адрес клиники уточняется при записи</p>
+        </div>
+    </div>
+    <div class="reviews" id="rev">
+        <div class="reviews__content wrap">
+            <div class="reviews__content-left">
+                <h4>Отзывы</h4>
+            </div>
+            <div class="reviews__content-right">
+                <div class="reviews__content-cards">
+                    <img src="imges/pupkin.png" alt="">
+                        <div class="reviews__content-text">
+                            <h4>Виктор Пупкин</h4>
+                            <p>Все отлично. Мой котенок теперь может себя чувствовать лучше чем  раньше</p>
+                        </div>
+                </div>
+                <div class="reviews__content-cards">
+                    <img src="imges/mazam.png" alt="">
+                        <div class="reviews__content-text">
+                            <h4>Лаура Мазаибек</h4>
+                            <p>Все отлично. Мой котенок теперь может себя чувствовать лучше чем  раньше</p>
+                        </div>
+                </div>
+                <div class="reviews__content-cards">    
+                    <img src="imges/kim.png" alt="">
+                        <div class="reviews__content-text">
+                            <h4>Ксюша Ким</h4>
+                            <p>Все отлично. Мой котенок теперь может себя чувствовать лучше чем  раньше</p>
+                        </div>
+                </div>
+                <div class="reviews__content-cards temporarily">
+                    <img src="imges/svet.png" alt="">
+                        <div class="reviews__content-text ">
+                            <h4>Светлана Любова</h4>
+                            <p>Все отлично. Мой котенок теперь может себя чувствовать лучше чем  раньше</p>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="consultation" id="consul">
+        <div class="consultation__content wrap">
+            <div class="consultation__content-text">
+                <h3>Консультация</h3>
+                <p>Ответим на все интересующие вопросы и создадим запись с помощью онлайн-консультации</p>
+            </div>
+            <form class="consultation__form" method="post" action="mail.php">
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="text" name="nickname" placeholder="Кличка питомца" required>
+                <input type="text" name="view" placeholder="Вид питомца" required>
+                <input type="tel" name="phone" placeholder="Номер телефона" id="phone" required>
+    <div class="consultation__form-checkbox">
+        <input type="checkbox" name="agreement" required/>
+        <p>Отправляя свои данные я соглашаюсь <span><a href="polit.html">политикой обработки персональных данных</a></span></p>
+    </div>
+
+    <div class="form__button">
+        <input type="submit" name="button" value="Отправить">
+    </div>                  
+
+</form>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer__content">
+            <div class="footer__content-left">
+                <p style="color:#ffff">ИРБИС<br><span></span></p>                      
+                        <ul class="footer__content-nav">
+                            <li><a href="#her">Главная</a></li>
+                            <li><a href="#accept">Услуги</a></li>
+                            <li><a href="#spec">Доктора</a></li>
+                            <li><a href="#rev">Отзывы</a></li>
+                            <li><a href="#consul">Запись</a></li>
+                        </ul>                   
+            </div>
+            <div class="footer__content-right">
+                <p class="footer__content-text">Россия, г. Москва, ул. Донецкая 106</p>
+                <a href="mailto:exoclintic@helper.com" class="footer__content-text">exoclintic@helper.com</a>
+                <p class="footer__content-ex">©2025 Ирбис +.</p>
+            </div>
+        </div>
+    </div> 
+    <script>
+    $(document).ready(function(){
+        $('#phone').inputmask("+7 (999) 999-99-99", { "placeholder": " " });
+    });
+</script>
+</body>
+    <script type="module" src="script.js"></script>
+</html>
